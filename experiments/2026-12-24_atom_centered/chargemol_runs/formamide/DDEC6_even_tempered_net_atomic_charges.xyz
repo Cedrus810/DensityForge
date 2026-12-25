@@ -1,0 +1,56 @@
+    6
+Nonperiodic system
+N     -0.684914    -0.045255     0.093482    -0.655978
+C      0.657099     0.059580    -0.091536     0.506039
+O      1.411708    -0.899898    -0.079063    -0.483069
+H     -1.073850    -0.966121     0.248977     0.324598
+H     -1.301152     0.754555     0.081440     0.316288
+H      0.991108     1.097138    -0.253299    -0.007878
+ 
+ Chargemol version 3.5 September 26, 2017.
+See ddec.sourceforge.net for latest version.
+ 
+Computational parameters:
+Number of radial integration shells =    100
+Cutoff radius (pm) =    500
+Error in the integrated total number of electrons before renormalization (e) =    6.1345E-11
+Charge convergence tolerance =    1.0000E-05
+Minimum radius for electron cloud penetration fitting (pm) =    200
+Minimum decay exponent for electron density of buried atom tails =   1.7500
+Maximum decay exponent for electron density of buried atom tails =  2.5000
+Number of iterations to convergence =      7
+ 
+The following XYZ coordinates are in angstroms. The atomic dipoles and quadrupoles are in atomic units.
+atom number, atomic symbol, x, y, z, net_charge, dipole_x, dipole_y, dipole_z, dipole_mag, Qxy, Qxz, Qyz,Q(x^2-y^2), Q(3z^2 - R^2), three eigenvalues of traceless quadrupole moment tensor
+    1 N     -0.684914    -0.045255     0.093482    -0.655978     0.044194    -0.002487    -0.005281     0.044578    -0.015658    -0.031894    -0.023017     0.036824    -0.467345    -0.159784     0.057112     0.102672
+    2 C      0.657099     0.059580    -0.091536     0.506039    -0.055562    -0.053391     0.013104     0.078163     0.019258     0.005653     0.006963     0.017332     0.143034    -0.044841    -0.004065     0.048907
+    3 O      1.411708    -0.899898    -0.079063    -0.483069    -0.030888     0.016623     0.002448     0.035162    -0.088179     0.021526     0.022797     0.006170     0.173248    -0.120533     0.058561     0.061972
+    4 H     -1.073850    -0.966121     0.248977     0.324598    -0.004828    -0.023271     0.003275     0.023991    -0.000022    -0.003863    -0.002997     0.003990    -0.053482    -0.018688     0.007238     0.011450
+    5 H     -1.301152     0.754555     0.081440     0.316288    -0.015358     0.019997    -0.000504     0.025219     0.000335    -0.004150    -0.003071     0.004562    -0.058024    -0.020213     0.007614     0.012599
+    6 H      0.991108     1.097138    -0.253299    -0.007878     0.027883     0.054915    -0.010003     0.062395     0.002001    -0.004934    -0.001156     0.027103    -0.043294    -0.015200    -0.006409     0.021608
+ 
+The sperically averaged electron density of each atom fit to a function of the form exp(a - br) for r >=rmin_cloud_penetration
+atom number,atomic symbol, x, y, z, a, b, Rsquared where a and b are in atomic units and Rsquared is the squared correlation coefficient
+    1 N     -0.684914    -0.045255     0.093482     4.094692     2.978039     0.989614
+    2 C      0.657099     0.059580    -0.091536     5.452593     3.378820     0.996136
+    3 O      1.411708    -0.899898    -0.079063     0.846059     2.567209     0.999229
+    4 H     -1.073850    -0.966121     0.248977     2.173253     3.173114     0.997893
+    5 H     -1.301152     0.754555     0.081440    -0.158850     2.671474     0.999131
+    6 H      0.991108     1.097138    -0.253299     7.629696     3.964048     0.970682
+ 
+  
+ Since the system is non-periodic, the total dipole and quadrupole moments were computed relative to the system center of mass.
+ Multipole moments (in atomic units) using the net atomic charges:
+ Partial_charge_dipole_x =   -1.2625   Partial_charge_dipole_y =    0.7766   Partial_charge_dipole_z =    0.0739     Partial_charge_dipole_magnitude =    1.4840
+ Partial_charge_quadrupole_xy =    0.9067   Partial_charge_quadrupole_xz =   -0.3009   Partial_charge_quadrupole_yz =   -0.2508   Partial_charge_quadrupole_x2minusy2 =    0.3589   Partial_charge_quadrupole_3z2minusr2 =   -2.5650
+ Eigenvalues of traceless quadrupole moment tensor =   -0.9225  -0.4967   1.4192
+ Multipole moments (in atomic units) using the net atomic charges and atomic dipoles:
+ Dipole_x =   -1.2970   Dipole_y =    0.7890   Dipole_z =    0.0770   Dipole_magnitude =    1.5201
+ Quadrupole_xy =    1.0465   Quadrupole_xz =   -0.2953   Quadrupole_yz =   -0.3061   Quadrupole_x2minusy2 =   -0.1178   Quadrupole_3z2minusr2 =   -2.7082
+ Eigenvalues of traceless quadrupole moment tensor =   -0.9758  -0.5967   1.5726
+ Multipole moments (in atomic units) using the net atomic charges, atomic dipoles, and atomic quadrupoles:
+ Dipole_x =   -1.2970   Dipole_y =    0.7890   Dipole_z =    0.0770   Dipole_magnitude =    1.5201
+ Full_quadrupole_xy =    0.9642   Full_quadrupole_xz =   -0.3129   Full_quadrupole_yz =   -0.3066   Full_quadrupole_x2minusy2 =   -0.0218   Full_quadrupole_3z2minusr2 =   -3.0140
+ Eigenvalues of traceless quadrupole moment tensor =   -1.0801  -0.4619   1.5420
+  
+ 2026/12/24  19:06:28

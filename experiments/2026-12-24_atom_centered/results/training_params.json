@@ -1,0 +1,176 @@
+{
+ "model": "DensityForge learned partition v0",
+ "default_params": [
+  0.6666666666666666,
+  4.0,
+  0.2,
+  1.75,
+  2.5
+ ],
+ "trained_params": [
+  0.24411510670647316,
+  3.994066048361905,
+  0.8,
+  2.0525758531580824,
+  2.5594944007236515
+ ],
+ "bounds": [
+  [
+   0.2,
+   0.95
+  ],
+  [
+   1.0,
+   8.0
+  ],
+  [
+   0.02,
+   0.8
+  ],
+  [
+   0.3,
+   4.0
+  ],
+  [
+   0.3,
+   6.0
+  ]
+ ],
+ "optimizer": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+ "calls": 69,
+ "seconds": 1927.4114989149966,
+ "gradient_check": {
+  "ad": -3.834856676340838e-05,
+  "fd": -3.8348583173992284e-05
+ },
+ "train_names": [
+  "acetate",
+  "acetonitrile",
+  "fluoromethane",
+  "formamide",
+  "imidazole",
+  "methanol",
+  "methylammonium",
+  "thiophene",
+  "ethylene_glycol",
+  "nma"
+ ],
+ "holdout_names": [
+  "chlorobenzene",
+  "dmso",
+  "nitromethane",
+  "water"
+ ],
+ "summary": {
+  "train": {
+   "default_rrmse": 0.22268279080272993,
+   "trained_rrmse": 0.19864337142823024,
+   "l0star_rrmse": 0.15648851785315657
+  },
+  "holdout": {
+   "default_rrmse": 0.282116607946381,
+   "trained_rrmse": 0.2703861828538526,
+   "l0star_rrmse": 0.18326357891747258
+  }
+ },
+ "molecules": {
+  "acetate": {
+   "split": "train",
+   "default_rrmse": 0.020736751367487993,
+   "trained_rrmse": 0.021200470277255676,
+   "l0star_rrmse": 0.014189071362012477,
+   "conformers": 1
+  },
+  "acetonitrile": {
+   "split": "train",
+   "default_rrmse": 0.10254916577903919,
+   "trained_rrmse": 0.10384268966751525,
+   "l0star_rrmse": 0.0783904838693982,
+   "conformers": 1
+  },
+  "chlorobenzene": {
+   "split": "holdout",
+   "default_rrmse": 0.3322769783867142,
+   "trained_rrmse": 0.3604842620225089,
+   "l0star_rrmse": 0.2855983857212942,
+   "conformers": 1
+  },
+  "dmso": {
+   "split": "holdout",
+   "default_rrmse": 0.5204727168469947,
+   "trained_rrmse": 0.47943655577084177,
+   "l0star_rrmse": 0.24971173311855988,
+   "conformers": 1
+  },
+  "fluoromethane": {
+   "split": "train",
+   "default_rrmse": 0.21926927301266935,
+   "trained_rrmse": 0.17142142791029089,
+   "l0star_rrmse": 0.15911865830359556,
+   "conformers": 1
+  },
+  "formamide": {
+   "split": "train",
+   "default_rrmse": 0.1046180006538389,
+   "trained_rrmse": 0.1167817802927454,
+   "l0star_rrmse": 0.09209580129354693,
+   "conformers": 1
+  },
+  "imidazole": {
+   "split": "train",
+   "default_rrmse": 0.217540191536478,
+   "trained_rrmse": 0.19758006488857727,
+   "l0star_rrmse": 0.1730762585521589,
+   "conformers": 1
+  },
+  "methanol": {
+   "split": "train",
+   "default_rrmse": 0.2342658334554756,
+   "trained_rrmse": 0.22520876374112891,
+   "l0star_rrmse": 0.17373756257013492,
+   "conformers": 1
+  },
+  "methylammonium": {
+   "split": "train",
+   "default_rrmse": 0.015762978100537745,
+   "trained_rrmse": 0.015010863502430936,
+   "l0star_rrmse": 0.012437711462456221,
+   "conformers": 1
+  },
+  "nitromethane": {
+   "split": "holdout",
+   "default_rrmse": 0.13760942638387022,
+   "trained_rrmse": 0.13107631604585293,
+   "l0star_rrmse": 0.0886445853688204,
+   "conformers": 1
+  },
+  "thiophene": {
+   "split": "train",
+   "default_rrmse": 0.6689751430843641,
+   "trained_rrmse": 0.5210135658695942,
+   "l0star_rrmse": 0.3823235303389332,
+   "conformers": 1
+  },
+  "water": {
+   "split": "holdout",
+   "default_rrmse": 0.13810731016794492,
+   "trained_rrmse": 0.11054759757620687,
+   "l0star_rrmse": 0.10909961146121586,
+   "conformers": 1
+  },
+  "ethylene_glycol": {
+   "split": "train",
+   "default_rrmse": 0.28724162261030334,
+   "trained_rrmse": 0.2478303261231621,
+   "l0star_rrmse": 0.21654800982311498,
+   "conformers": 3
+  },
+  "nma": {
+   "split": "train",
+   "default_rrmse": 0.35586894842710476,
+   "trained_rrmse": 0.36654376200960176,
+   "l0star_rrmse": 0.2629680909562142,
+   "conformers": 3
+  }
+ }
+}

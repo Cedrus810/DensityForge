@@ -1,0 +1,25 @@
+<net charge>
+0.0
+</net charge>
+
+<periodicity along A, B, and C vectors>
+.false.
+.false.
+.false.
+</periodicity along A, B, and C vectors>
+
+<atomic densities directory complete path>
+/tmp/ddec6_chargemol_3.5_oracle/chargemol_09_26_2017/atomic_densities/
+</atomic densities directory complete path>
+
+<input filename>
+chlorobenzene.wfx
+</input filename>
+
+<charge type>
+DDEC6
+</charge type>
+
+<compute BOs>
+.false.
+</compute BOs>

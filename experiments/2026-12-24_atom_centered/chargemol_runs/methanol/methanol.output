@@ -1,0 +1,453 @@
+  
+ ******************** TIME CONTROL ********************
+ Starting Chargemol version 3.5 September 26, 2017.
+ ******************************************************
+  
+ Starting DDEC program
+ 2026/12/24  19:06:09
+ Copyright (c) 2014, 2015, 2016 by Thomas A. Manz and Nidia Gabaldon Limas. Rights reserved.
+  
+ **************** THREAD INFORMATION ******************
+ Job running using OpenMP.
+ The number of parallel threads is:            8
+  
+ ******************************************************
+  
+ /tmp/ddec6_chargemol_3.5_oracle/chargemol_09_26_2017/atomic_densities/                                                                                                                                  
+ GTO basis set type is supported. Calculation will proceed.
+ ncenters=     6
+ norbitals=       9
+ netcharge= 0.00
+ nprimitives=    78
+ Natural orbital occupation numbers for alpha (1st column) and beta (2nd column) electrons.
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+      1.0000      1.0000
+ The total number of electrons in natural orbitals is
+ included electrons=      18
+ Sorting the basis set primitives:
+ natoms=     6
+ The number of valence electrons is consistent with the sum of orbital occupations.
+  
+ ******************** TIME CONTROL ********************
+ Starting generate_density_grids_from_gaussian_basis_set_coefficients
+ ******************************************************
+  
+    0.1400    0.0000    0.0000
+    0.0000    0.1400    0.0000
+    0.0000    0.0000    0.1400
+ Initial setup of atoms using temporary origin (0,0,0)
+ center_nabc =
+          -5           0           0
+          13          -5          -5
+          -7          -2          15
+         -15          -9          -7
+          -7          14          -4
+          21           3           1
+ delta_na=     69
+ delta_nb=     69
+ delta_nc=     69
+ Compute a better origin and number of grid points along each grid direction
+ totnumA=     192
+ totnumB=     192
+ totnumC=     192
+ The new origin is
+  -12.6000  -11.7600  -11.4800
+ Compute atomic positions using the better origin
+ center_nabc =
+          85          84          82
+         103          79          77
+          83          82          97
+          75          75          75
+          83          98          78
+         111          87          83
+ Making sure the atomic coordinates for periodic directions are inside the reference unit cell.
+ The adjusted atomic coordinates are
+   -0.7004   -0.0400   -0.0022
+    1.7859   -0.7410   -0.6986
+   -0.9305   -0.2497    2.0392
+   -2.0423   -1.2731   -0.9723
+   -1.0462    1.9188   -0.5569
+    2.9335    0.3851    0.1908
+  
+ The adjusted center_nabc is
+          85          84          82
+         103          79          77
+          83          82          97
+          75          75          75
+          83          98          78
+         111          87          83
+ nimages=       1
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 1 in    0.0000000000000000      seconds.
+ ******************************************************
+  
+ Setup of grid points was successful.
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 2 in    1.0000000474974513E-003 seconds
+ ******************************************************
+  
+ The number of primitive pair blocks are     859
+ The total number of included primitives is:    2870
+ The number of primitive products to treat analytically is:    1157
+ The number of primitive products to treat numerically is:    1713
+  
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 3 in    3.0000000260770321E-003 seconds
+ ******************************************************
+  
+ The one-particle density matrix is properly normalized.
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 4 in    4.0000001899898052E-003 seconds
+ ******************************************************
+  
+ The transformation of gaussian primitives was succesful.
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 5 in    1.7000000923871994E-002 seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 6 in    1.7000000923871994E-002 seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Before loop    5.6000001728534698E-002 seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Before interpolation    6.3600001335144043      seconds
+ ******************************************************
+  
+ Generation of the valence and spin density for each grid point was successful.
+ The maximum pair correction was:    3.5588E-04
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 7 (loop + interpolation) in    6.4419999122619629      seconds
+ ******************************************************
+  
+ The raw number of core electrons is:    4.3057E+00
+  
+ ******************** TIME CONTROL ********************
+ Starting add_missing_core_density
+ ******************************************************
+  
+ center_nabc =
+          85          84          82
+         103          79          77
+          83          82          97
+          75          75          75
+          83          98          78
+         111          87          83
+ delta_na=     69
+ delta_nb=     69
+ delta_nc=     69
+  
+ ******************** TIME CONTROL ********************
+ Starting check_grid_spacing
+ ******************************************************
+  
+ The grid spacing in your electron density input file is adequate.
+  
+ ******************** TIME CONTROL ********************
+ Finished check_grid_spacing in    4.6000000089406967E-002 seconds
+ ******************************************************
+  
+ Checking to see that all core electrons are accounted for:
+  
+ Printing atom number, atomic number, core electrons, and missing core for each atom.
+ (Missing core electrons will be inserted using stored core electron reference densities.)
+    1    6     2.057544    0
+    2    8     2.148375    0
+    3    1     0.011963    0
+    4    1     0.011761    0
+    5    1     0.011963    0
+    6    1     0.011448    0
+ Finished the check for missing core electrons.
+  
+ ******************** TIME CONTROL ********************
+ Finished add_missing_core_density in    4.6000000089406967E-002 seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Finished Step 8 in    6.5729999542236328      seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Finished generate_density_grids_from_gaussian_basis_set_coefficients in    6.5729999542236328      seconds
+ ******************************************************
+  
+ ncore =        4.2531
+ nvalence =       13.7469
+ pixelvolume =    2.7440E-03
+ numerically integrated valence density =    1.3747E+01
+ sum_valence_occupancy_correction =    0.0000E+00
+ checkme =    4.4061E-11
+ The grid spacing is adequate and all electrons are properly accounted for.
+ Calculation will proceed.
+ Making sure the atomic coordinates for periodic directions are inside the reference unit cell.
+ The adjusted atomic coordinates are
+   -0.7004   -0.0400   -0.0022
+    1.7859   -0.7410   -0.6986
+   -0.9305   -0.2497    2.0392
+   -2.0423   -1.2731   -0.9723
+   -1.0462    1.9188   -0.5569
+    2.9335    0.3851    0.1908
+  
+ The adjusted center_nabc is
+          85          84          82
+         103          79          77
+          83          82          97
+          75          75          75
+          83          98          78
+         111          87          83
+  
+ ******************** TIME CONTROL ********************
+ Starting core_iterator
+ ******************************************************
+  
+ Iteratively solving for the core charge distributions:
+ Iteration=   1
+ change=   2.172062E+00
+ Iteration=   2
+ change=   1.323078E-02
+ Iteration=   3
+ change=   3.442057E-05
+ Iteration=   4
+ change=   1.329537E-05
+ Iteration=   5
+ change=   7.023353E-06
+ Iteration=   6
+ change=   4.064431E-06
+ Correcting the core density grid
+ iteration=            1
+ iteration=            2
+ iteration=            3
+ Core density grid corrected in the following number of iterations: 
+ iter=            3
+  
+ ******************** TIME CONTROL ********************
+ Finished core_iterator in    1.5440000295639038      seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Starting valence_iterator
+ ******************************************************
+  
+ Iteratively solving for the atomic partial charge distributions:
+ Normalization =   1.0000000000118296     
+ Information for noniterative Hirshfeld method will be printed now.
+  
+ ******************** TIME CONTROL ********************
+ Starting local_multipole_moment_analysis
+ ******************************************************
+  
+ Multipole analysis for each of the expansion sites.
+ XYZ coordinates, net charges, and multipoles are in atomic units. Dipoles and quadrupoles are for valence electrons.
+ center number, atomic number, x, y, z, net_charge, dipole_x, dipole_y, dipole_z, dipole_mag, Qxy, Qxz, Qyz, Q(x^2-y^2), Q(3z^2 - R^2),three eigenvalues of traceless quadrupole moment tensor
+     1     6 -0.700357 -0.040041 -0.002213 -0.001245  0.051647 -0.021058 -0.019735  0.059163  0.025215  0.018684  0.013256  0.034439 -0.045489 -0.025993 -0.020520  0.046513
+     2     8  1.785855 -0.740975 -0.698586 -0.255841 -0.065232  0.117538  0.101570  0.168484  0.083682  0.060452  0.042560  0.162174 -0.206424 -0.099392 -0.071347  0.170739
+     3     1 -0.930458 -0.249746  2.039198  0.026177 -0.016437 -0.013334  0.132496  0.134176  0.003087  0.019992  0.007648  0.006775 -0.195157 -0.069350  0.027941  0.041410
+     4     1 -2.042339 -1.273107 -0.972334  0.042148 -0.099000 -0.085633 -0.066974  0.147036 -0.035588 -0.027673 -0.022537 -0.017013  0.039641 -0.060473  0.029681  0.030792
+     5     1 -1.046245  1.918773 -0.556910  0.026503 -0.023971  0.126936 -0.035500  0.133968  0.025616 -0.002210  0.022222  0.091231  0.070315 -0.069284  0.027786  0.041497
+     6     1  2.933541  0.385098  0.190845  0.162259  0.143422  0.129058  0.101046  0.217798 -0.019590 -0.015057 -0.019408 -0.002539  0.020595 -0.036656  0.014373  0.022283
+  
+ ******************** TIME CONTROL ********************
+ Finished local_multipole_moment_analysis in    8.7999999523162842E-002 seconds
+ ******************************************************
+  
+ Information for noniterative CM5 method will be printed now.
+ The computed CM5 net atomic charges are:
+    -0.127522    -0.473256     0.084693     0.100883     0.085019     0.330182
+ Hirshfeld and CM5 analysis finished, calculation of iterative AIM will proceed.
+ iter =            1
+ Localized charges for the current iteration: 
+     -0.130804     -0.524749      0.101539      0.122572      0.102058      0.329385
+ Net atomic charges for the current iteration: 
+     -0.001245     -0.255841      0.026177      0.042148      0.026503      0.162259
+ The updated reference ion charges will be: 
+     -0.087618     -0.435113      0.076418      0.095764      0.076873      0.273676
+ Normalization =   1.0000000000118336     
+ iter =            2
+ Localized charges for the current iteration: 
+     -0.215023     -0.708871      0.140507      0.168837      0.141411      0.473138
+ Net atomic charges for the current iteration: 
+     -0.077535     -0.482382      0.068719      0.094727      0.069242      0.327228
+ The updated reference ion charges will be: 
+     -0.169194     -0.633374      0.116578      0.144134      0.117355      0.424501
+  
+ ******************************************************
+ Finished first 2 partitioning steps in   0.53899997472763062      seconds
+ ******************************************************
+  
+ normalization=       1.000000
+  
+ ******************************************************
+ Finished conditioned number of reference ion electrons in   0.11100000143051147      seconds
+ ******************************************************
+  
+  
+ ******************************************************
+ Finished conditioned monotonic decay of reference density in    0.0000000000000000      seconds
+ ******************************************************
+  
+ iter = 3
+ Iterations to converge reshaping: 
+           1
+  
+ ******************************************************
+ Finished tau calculation in   0.13300000131130219      seconds
+ ******************************************************
+  
+ Conditioned reference density computation complete.
+  
+ ******************************************************
+ Finished 3rd partitioning step in   0.24400000274181366      seconds
+ This is the number of second to condition the reference densities plus the calculation of tau
+ ******************************************************
+  
+ iteration=            4
+ Normalization:   1.000000000
+ Net atomic charges for the current iteration: 
+     -0.128605     -0.557394      0.084791      0.116164      0.085148      0.399895
+ Max change:  7.501175E-02
+ Maximum density change:  1.252496E+02
+ Iterations to converge reshaping: 
+           1
+ iteration=            5
+ Normalization:   1.000000000
+ Net atomic charges for the current iteration: 
+     -0.092997     -0.517254      0.067481      0.099962      0.067615      0.375193
+ Max change:  4.013966E-02
+ Maximum density change:  8.584047E-03
+ Iterations to converge reshaping: 
+           1
+ iteration=            6
+ Normalization:   1.000000001
+ Net atomic charges for the current iteration: 
+     -0.064980     -0.493687      0.056251      0.089743      0.056266      0.356407
+ Max change:  2.801678E-02
+ Maximum density change:  4.239644E-03
+ Iterations to converge reshaping: 
+           1
+ iteration=            7
+ Normalization:   1.000000001
+ Net atomic charges for the current iteration: 
+     -0.042227     -0.477830      0.047727      0.082098      0.047686      0.342546
+ Max change:  2.275307E-02
+ Maximum density change:  2.377978E-03
+  
+ ******************************************************
+ Finished charge partitioning steps 4-7 in   0.48699998855590820      seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Finished valence_iterator in    1.2699999809265137      seconds
+ ******************************************************
+  
+  
+ ******************** TIME CONTROL ********************
+ Starting local_multipole_moment_analysis
+ ******************************************************
+  
+ Multipole analysis for each of the expansion sites.
+ XYZ coordinates, net charges, and multipoles are in atomic units. Dipoles and quadrupoles are for valence electrons.
+ center number, atomic number, x, y, z, net_charge, dipole_x, dipole_y, dipole_z, dipole_mag, Qxy, Qxz, Qyz, Q(x^2-y^2), Q(3z^2 - R^2),three eigenvalues of traceless quadrupole moment tensor
+     1     6 -0.700357 -0.040041 -0.002213 -0.042227  0.121711 -0.050310 -0.047873  0.140130 -0.038853 -0.036452  0.014395  0.073787 -0.074613 -0.041571 -0.038815  0.080386
+     2     8  1.785855 -0.740975 -0.698586 -0.477830 -0.174667  0.069598  0.066409  0.199406  0.025212  0.005341  0.078284  0.265103 -0.324479 -0.170951 -0.016270  0.187222
+     3     1 -0.930458 -0.249746  2.039198  0.047727  0.002528 -0.007048  0.027352  0.028358 -0.006322 -0.001237  0.000015  0.015415 -0.011578 -0.008080 -0.003901  0.011982
+     4     1 -2.042339 -1.273107 -0.972334  0.082098 -0.013955 -0.022197 -0.017764  0.031670 -0.003885 -0.004147  0.004773  0.013227 -0.015885 -0.009474 -0.002509  0.011983
+     5     1 -1.046245  1.918773 -0.556910  0.047686  0.000638  0.025734 -0.011825  0.028328 -0.001588 -0.006827 -0.000579  0.013539 -0.016228 -0.008364 -0.003864  0.012228
+     6     1  2.933541  0.385098  0.190845  0.342546  0.016836  0.017769  0.013726  0.028064  0.002602  0.001175  0.010268  0.011486 -0.018625 -0.014878  0.004332  0.010546
+  
+ ******************** TIME CONTROL ********************
+ Finished local_multipole_moment_analysis in    8.5000000894069672E-002 seconds
+ ******************************************************
+  
+ center_of_mass:   0.595057 -0.360430 -0.327608
+  
+ Since the system is nonperiodic, total multipole moment analysis will be performed.
+ Total multipole moments are computed using the center of mass as the origin.
+ Dipole and quadrupole moments using the net atomic charges.
+ This corresponds to truncatating the distributed multipole expansion at monopole order.
+ partial_charge_dipole_x=     -0.080858
+ partial_charge_dipole_y=      0.462724
+ partial_charge_dipole_z=      0.390213
+ partial_charge_dipole_magnitude     0.610670
+ partial_charge_quadrupole_xy=      0.842426
+ partial_charge_quadrupole_xz=      0.629412
+ partial_charge_quadrupole_yz=      0.096432
+ partial_charge_quadrupole_x2minusy2=      1.501837
+ partial_charge_quadrupole_3z2minusr2=     -1.717273
+ Dipole and quadrupole moments using the net atomic charges and the atomic dipoles.
+ This corresponds to truncatating the distributed multipole expansion at dipole order.
+ dipole_x=     -0.127768
+ dipole_y=      0.496270
+ dipole_z =      0.420238
+ dipole_magnitude=      0.662728
+ quadrupole_xy=      1.191568
+ quadrupole_xz=      0.955102
+ quadrupole_yz=      0.017096
+ quadrupole_x2minusy2=      0.815515
+ quadrupole_3z2minusr2 =     -1.042831
+ Dipole and quadrupole moments using the net atomic charges, atomic dipoles, and atomic quadrupoles.
+ This corresponds to truncatating the distributed multipole expansion at quadrupole order.
+ dipole_x=     -0.127768
+ dipole_y=      0.496270
+ dipole_z=      0.420238
+ dipole_magnitude=   0.66272803508376010     
+ full_quadrupole_xy=      1.168734
+ full_quadrupole_xz=      0.912957
+ full_quadrupole_yz=      0.124252
+ full_quadrupole_x2minusy2=      1.208072
+ full_quadrupole_3z2minusr2 =     -1.504238
+ Calculation of the electron cloud penetration terms
+ Normal termination of Chargemol program.
+ Copyright (c) 2014, 2015, 2016, 2017 by Thomas A. Manz and Nidia Gabaldon Limas. Rights reserved.
+ Use and distribution of this program is subject to certain licensing restrictions.
+ Please see ddec.sourceforge.net for details.
+  
+ Please cite the following journal references when using this program to compute DDEC6 charges:
+ N. Gabaldon Limas and T. A. Manz,  "Introducing DDEC6 atomic population analysis: part 2. 
+ Computed results for a wide range of periodic and nonperiodic materials," RSC Advances, Vol. 6 (2016) 45727-45747.
+ T. A. Manz and N. Gabaldon Limas, "Introducing DDEC6 atomic population analysis: part 1.
+ Charge partitioning theory and methodology," RSC Advances, Vol. 6 (2016) 47771-47801.
+ If desired, you can also cite references listed below for the DDEC3 and earlier methods.
+  
+ Please cite the following journal references when using this program to compute DDEC, Hirshfeld, or ISA charges:
+ Thomas A. Manz and David S. Sholl, "Improved Atoms-in-Molecule Charge Partitioning Functional for Simultaneously Reproducing the Electrostatic
+ Potential and Chemical States in Periodic and Non-Periodic Materials", J. Chem. Theory Comput., Vol. 8 (2012) 2844-2867.
+ Thomas A. Manz and David S. Sholl, "Chemically Meaningful Atomic Charges that Reproduce the Electrostatic Potential in Periodic and Nonperiodic
+ Materials", J. Chem. Theory Comput., Vol. 6 (2010) 2455-2468.
+  
+ Please cite the following journal reference when using this program to compute atomic spin moments:
+ Thomas A. Manz and David S. Sholl, "Methods for Computing Accurate Atomic Spin Moments for Collinear and Noncollinear Magnetism in Periodic and
+ Nonperiodic Materials", J. Chem. Theory Comput., Vol. 7 (2011) 4146-4164.
+  
+ Please cite the following reference when using this program to compute bond orders:
+ Thomas A. Manz, "Introducing DDEC6 atomic population analysis: part 3. Comprehensive method to compute bond orders.", RSC Advances, Vol. 7 (2017) 45552-45581.
+  
+ Exiting Chargemol
+ 2026/12/24  19:06:19
+  
+ ******************** TIME CONTROL ********************
+ Finished chargemol in    9.5010004043579102      seconds
+ ******************************************************
+  
